@@ -1,4 +1,4 @@
 Welcome to the solubles wiki!
-* Sort
-* * Merge Sort
 
+* Sort
+   1. Merge Sort
